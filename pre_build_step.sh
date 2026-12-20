@@ -1,5 +1,5 @@
 #!/bin/sh
-cd `realpath "${0%/*}"`;
+cd "${0%/*}";
 if [ `uname` = "Darwin" ]; then
   clang++ libmode.cpp -shared -arch x86_64 -arch arm64 -framework Cocoa -o libmode.dylib;
 elif [ `uname` = "Linux" ]; then
