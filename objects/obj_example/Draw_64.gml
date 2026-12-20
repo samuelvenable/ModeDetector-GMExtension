@@ -1,0 +1,10 @@
+SystemSetMode();
+var mode = string(SystemGetMode());
+draw_set_font(fnt_example);
+draw_set_halign(fa_center);
+draw_set_valign(fa_middle);
+display_set_gui_size(window_get_width(), window_get_height());
+draw_set_color((mode == "dark") ? c_dkgray : c_ltgray);
+draw_rectangle(-32, -32, window_get_width() + 32, window_get_height() + 32, false);
+draw_set_color((mode == "dark") ? c_white : c_black);
+draw_text(window_get_width() / 2, window_get_height() / 2, mode + " mode");
