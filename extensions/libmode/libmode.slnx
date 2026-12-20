@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="libmode.vcxproj" Id="05a28810-c2bb-4383-9127-6bc97e9bf341" />
+</Solution>
