@@ -4,6 +4,7 @@
 #include <cstring>
 #if defined(_MSC_VER)
 #pragma comment(lib, "dwmapi.lib")
+#pragma comment(lib, "advapi32.lib")
 #endif
 #if !defined(DWMWA_USE_IMMERSIVE_DARK_MODE)
 #define DWMWA_USE_IMMERSIVE_DARK_MODE 20
