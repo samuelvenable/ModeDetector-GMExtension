@@ -53,8 +53,8 @@ EXPORTED_FUNCTION const char *SystemGetMode() {
   #if defined(_WIN32)
   DWORD value = 1;
   DWORD dataSize = sizeof(value);
-  LONG result = RegGetValueW(HKEY_CURRENT_USER, L"Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize", L"AppsUseLightTheme", RRF_RT_REG_DWORD, nullptr, &value, &dataSize);
-  if (result == ERROR_SUCCESS) {
+  LSTATUS status = RegGetValueW(HKEY_CURRENT_USER, L"Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize", L"AppsUseLightTheme", RRF_RT_REG_DWORD, nullptr, &value, &dataSize);
+  if (status == ERROR_SUCCESS) {
     result = ((value == 0) ? "dark" : "light");
     return result.c_str();
   }
