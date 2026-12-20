@@ -10,7 +10,7 @@
 #define DWMWA_USE_IMMERSIVE_DARK_MODE 20
 #endif
 #elif defined(__APPLE__)
-#include <Cocoa/Cocoa.h>
+#include <AppKit/AppKit.h>
 #elif defined(__linux__)
 #include <dbus/dbus.h>
 #include <cstdint>
